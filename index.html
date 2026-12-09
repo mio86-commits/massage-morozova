@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Детский массаж в Бердске — Лариса Морозова | Медсестра с сертификатом</title>
+<meta name="description" content="Профессиональный детский массаж для малышей в Бердске. Медсестра с сертификатом, опыт работы. Дома или с выездом на дом. Запись по телефону 8 913 746-45-77.">
+<style>
+  :root{
+    --primary:#5b8c85; /* Спокойный мятно-зелёный */
+    --primary-dark:#476f6a;
+    --primary-light:#e8f3f1;
+    --accent:#e6b8a2; /* Пудрово-персиковый */
+    --text:#3a4a47;
+    --text-light:#6b7b77;
+    --bg:#fdfbf9;
+    --white:#ffffff;
+    --radius:16px;
+    --shadow:0 6px 24px rgba(91,140,133,0.08);
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;color:var(--text);background:var(--bg);line-height:1.6;}
+  a{color:var(--primary);text-decoration:none;}
+  .container{max-width:1100px;margin:0 auto;padding:0 20px;}
+
+  /* HEADER */
+  header{background:var(--white);border-bottom:1px solid #f0eae4;position:sticky;top:0;z-index:100;box-shadow:0 2px 10px rgba(0,0,0,0.02);}
+  .header-inner{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:16px;flex-wrap:wrap;}
+  .logo-wrap{display:flex;align-items:center;gap:12px;}
+  .logo-icon{width:48px;height:48px;flex-shrink:0;}
+  .logo-text{font-weight:700;font-size:1.15rem;color:var(--primary-dark);line-height:1.2;}
+  .logo-text span{display:block;font-weight:400;font-size:.8rem;color:var(--text-light);margin-top:2px;}
+  
+  .header-phone{display:flex;align-items:center;gap:16px;flex-wrap:wrap;}
+  .header-phone a.phone{font-weight:700;font-size:1.05rem;color:var(--text);}
+  .btn{display:inline-block;background:var(--primary);color:#fff;padding:12px 26px;border-radius:50px;font-weight:600;transition:.2s;box-shadow:0 4px 12px rgba(91,140,133,0.2);}
+  .btn:hover{background:var(--primary-dark);transform:translateY(-1px);}
+  .btn-accent{background:var(--accent);color:var(--text);box-shadow:0 4px 12px rgba(230,184,162,0.3);}
+  .btn-accent:hover{background:#d9a78f;color:var(--text);}
+
+  /* HERO */
+  .hero{background:linear-gradient(135deg,var(--primary-light) 0%,#fdfbf9 100%);padding:80px 0 60px;position:relative;overflow:hidden;}
+  .hero-inner{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center;position:relative;z-index:2;}
+  .hero h1{font-size:2.4rem;line-height:1.2;margin-bottom:20px;color:var(--primary-dark);}
+  .hero p{font-size:1.15rem;color:var(--text-light);margin-bottom:30px;max-width:500px;}
+  .hero .badge{display:inline-block;background:var(--white);color:var(--primary);padding:8px 18px;border-radius:20px;font-size:.9rem;margin-bottom:20px;box-shadow:var(--shadow);font-weight:600;}
+  .hero-img{background:var(--white);border-radius:var(--radius);height:320px;display:flex;align-items:center;justify-content:center;font-size:5rem;box-shadow:var(--shadow);}
+  .hero-img::after{content:"👶";}
+  @media(max-width:760px){.hero-inner{grid-template-columns:1fr;}.hero h1{font-size:1.8rem;}.hero-img{display:none;}}
+
+  /* SECTIONS */
+  section{padding:70px 0;}
+  section.alt{background:var(--white);}
+  h2{font-size:1.8rem;margin-bottom:12px;color:var(--primary-dark);}
+  .sub{color:var(--text-light);margin-bottom:40px;font-size:1.05rem;}
+
+  /* ABOUT */
+  .about-grid{display:grid;grid-template-columns:280px 1fr;gap:40px;align-items:start;}
+  .about-photo{background:var(--primary-light);border-radius:var(--radius);height:340px;display:flex;align-items:center;justify-content:center;font-size:6rem;box-shadow:var(--shadow);}
+  .about-photo::after{content:"👩‍⚕️";}
+  .about-text p{margin-bottom:16px;font-size:1.05rem;}
+  .about-text ul{list-style:none;margin-top:20px;}
+  .about-text li{padding-left:30px;position:relative;margin-bottom:12px;font-size:1.05rem;}
+  .about-text li::before{content:"🌸";position:absolute;left:0;top:2px;font-size:1rem;}
+  @media(max-width:760px){.about-grid{grid-template-columns:1fr;}.about-photo{height:240px;}}
+
+  /* SERVICES */
+  .services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;}
+  .service-card{background:var(--white);border:1px solid #f0eae4;border-radius:var(--radius);padding:30px;transition:.3s;display:flex;flex-direction:column;box-shadow:0 4px 12px rgba(0,0,0,0.02);}
+  section.alt .service-card{background:var(--bg);}
+  .service-card:hover{border-color:var(--primary);box-shadow:var(--shadow);transform:translateY(-4px);}
+  .service-card h3{font-size:1.15rem;margin-bottom:10px;color:var(--primary-dark);}
+  .service-card p{font-size:.95rem;color:var(--text-light);margin-bottom:16px;flex-grow:1;}
+  .price{font-weight:700;color:var(--primary);font-size:1.1rem;margin-top:auto;}
+
+  /* WHY US */
+  .features-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:30px;}
+  .feature{text-align:center;padding:20px;}
+  .feature-icon{font-size:2.5rem;margin-bottom:16px;display:block;}
+  .feature h3{font-size:1.1rem;margin-bottom:8px;color:var(--primary-dark);}
+  .feature p{font-size:.95rem;color:var(--text-light);}
+
+  /* STEPS */
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px;counter-reset:step;}
+  .step{text-align:center;position:relative;}
+  .step::before{counter-increment:step;content:counter(step);width:50px;height:50px;border-radius:50%;background:var(--accent);color:var(--text);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:1.3rem;margin:0 auto 16px;box-shadow:0 4px 12px rgba(230,184,162,0.3);}
+  .step h3{font-size:1.05rem;margin-bottom:8px;}
+  .step p{font-size:.95rem;color:var(--text-light);}
+
+  /* CONTACTS */
+  .contacts-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;}
+  .contact-item{display:flex;gap:16px;margin-bottom:28px;}
+  .contact-icon{width:50px;height:50px;background:var(--primary-light);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.4rem;flex-shrink:0;}
+  .contact-item h3{font-size:1rem;margin-bottom:2px;color:var(--primary-dark);}
+  .contact-item p,.contact-item a{font-size:1.05rem;color:var(--text-light);}
+  .contact-item a.phone-link{font-weight:700;color:var(--text);font-size:1.2rem;}
+  .map-box{background:var(--primary-light);border-radius:var(--radius);height:320px;display:flex;align-items:center;justify-content:center;color:var(--text-light);text-align:center;padding:20px;font-size:1.1rem;}
+  @media(max-width:760px){.contacts-grid{grid-template-columns:1fr;}}
+
+  /* FOOTER */
+  footer{background:var(--primary-dark);color:#cfe0de;padding:40px 0;font-size:.9rem;}
+  footer a{color:#fff;}
+  .footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="container header-inner">
+    <div class="logo-wrap">
+      <!-- SVG ЛОГОТИП: Мягкий круг с ладошками -->
+      <svg class="logo-icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="50" cy="50" r="45" fill="#e8f3f1"/>
+        <path d="M 30 60 Q 30 40 50 40 Q 70 40 70 60" fill="none" stroke="#5b8c85" stroke-width="6" stroke-linecap="round"/>
+        <circle cx="50" cy="65" r="8" fill="#e6b8a2"/>
+        <path d="M 15 75 L 25 75 M 75 75 L 85 75" stroke="#5b8c85" stroke-width="4" stroke-linecap="round"/>
+      </svg>
+      <div class="logo-text">
+        Лариса Морозова
+        <span>Детский массаж · Бердск</span>
+      </div>
+    </div>
+    <div class="header-phone">
+      <a class="phone" href="tel:+79137464577">8 913 746-45-77</a>
+      <a class="btn" href="#contacts">Записаться</a>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container hero-inner">
+    <div>
+      <div class="badge">Медсестра с сертификатом · Опыт работы с малышами</div>
+      <h1>Профессиональный детский массаж в Бердске</h1>
+      <p>Бережный массаж для малышей с первых дней жизни. Помогаю укрепить здоровье, снять тонус и поддержать правильное развитие. На дому или с выездом к вам.</p>
+      <a class="btn btn-accent" href="#contacts">Записаться на массаж</a>
+    </div>
+    <div class="hero-img"></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section>
+  <div class="container">
+    <h2>О специалисте</h2>
+    <p class="sub">Лариса Николаевна Морозова</p>
+    <div class="about-grid">
+      <div class="about-photo"></div>
+      <div class="about-text">
+        <p>Я — медсестра с профильным сертификатом по детскому массажу. Работаю с малышами с первых дней жизни и до 3 лет (по показаниям — и старше).</p>
+        <p>За годы практики поняла главное: детский массаж — это не просто «процедура», а забота о здоровье и спокойствии мамы и малыша. Я всегда объясняю, что и зачем делаю, и нахожу подход к каждому ребёнку.</p>
+        <ul>
+          <li>Медицинское образование (медсестра)</li>
+          <li>Сертификат по детскому массажу</li>
+          <li>Работа с малышами до года</li>
+          <li>Индивидуальный подход к каждому ребёнку</li>
+          <li>Приём на дому или с выездом к вам</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="alt">
+  <div class="container">
+    <h2>Услуги и стоимость</h2>
+    <p class="sub">Цены уточняйте по телефону — они зависят от зоны и количества сеансов</p>
+    <div class="services-grid">
+      <div class="service-card">
+        <h3>Общий детский массаж</h3>
+        <p>Укрепление мышц, нормализация тонуса, поддержка общего развития малыша.</p>
+        <div class="price">Цена уточняется</div>
+      </div>
+      <div class="service-card">
+        <h3>Массаж при тонусе</h3>
+        <p>Помощь при гипертонусе/гипотонусе мышц, работа по рекомендации невролога.</p>
+        <div class="price">Цена уточняется</div>
+      </div>
+      <div class="service-card">
+        <h3>Массаж при кривошее</h3>
+        <p>Коррекция положения головы, работа с шейно-воротниковой зоной.</p>
+        <div class="price">Цена уточняется</div>
+      </div>
+      <div class="service-card">
+        <h3>Массаж животика</h3>
+        <p>Помощь при коликах, нормализация пищеварения, мягкое воздействие.</p>
+        <div class="price">Цена уточняется</div>
+      </div>
+      <div class="service-card">
+        <h3>Массаж при пупочной грыже</h3>
+        <p>Специальные техники для укрепления мышц живота (после консультации с врачом).</p>
+        <div class="price">Цена уточняется</div>
+      </div>
+      <div class="service-card">
+        <h3>Выезд на дом</h3>
+        <p>Приезжаю к вам с необходимым оборудованием. Все условия для комфорта малыша.</p>
+        <div class="price">Цена уточняется</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES / WHY US -->
+<section>
+  <div class="container">
+    <h2>Почему мне доверяют</h2>
+    <p class="sub">Безопасность, опыт и забота — основа моей работы</p>
+    <div class="features-grid">
+      <div class="feature">
+        <span class="feature-icon">🛡️</span>
+        <h3>Медицинский контроль</h3>
+        <p>Медсестра с сертификатом. Строго соблюдаю нормы безопасности и гигиены.</p>
+      </div>
+      <div class="feature">
+        <span class="feature-icon">🤱</span>
+        <h3>Только для малышей</h3>
+        <p>Специализируюсь на детях с первых дней жизни. Знаю все особенности.</p>
+      </div>
+      <div class="feature">
+        <span class="feature-icon">🏠</span>
+        <h3>Комфорт дома</h3>
+        <p>Выезжаю к вам. Малыш в привычной обстановке, мама рядом — меньше стресса.</p>
+      </div>
+      <div class="feature">
+        <span class="feature-icon">💬</span>
+        <h3>Обратная связь</h3>
+        <p>Всегда на связи. Отвечаю на вопросы, объясняю каждый шаг процедуры.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STEPS -->
+<section class="alt">
+  <div class="container">
+    <h2>Как проходит запись</h2>
+    <p class="sub">Всего 4 простых шага</p>
+    <div class="steps">
+      <div class="step">
+        <h3>Звонок</h3>
+        <p>Вы звоните или пишете в мессенджер.</p>
+      </div>
+      <div class="step">
+        <h3>Консультация</h3>
+        <p>Обсуждаем возраст, особенности и пожелания.</p>
+      </div>
+      <div class="step">
+        <h3>Договорённость</h3>
+        <p>Выбираем удобное время и место (дома или выезд).</p>
+      </div>
+      <div class="step">
+        <h3>Сеанс</h3>
+        <p>Провожу массаж с заботой и вниманием к малышу.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTS -->
+<section id="contacts">
+  <div class="container">
+    <h2>Контакты и запись</h2>
+    <p class="sub">Запись по телефону или в мессенджерах</p>
+    <div class="contacts-grid">
+      <div>
+        <div class="contact-item">
+          <div class="contact-icon">📞</div>
+          <div>
+            <h3>Телефон</h3>
+            <a class="phone-link" href="tel:+79137464577">8 913 746-45-77</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">💬</div>
+          <div>
+            <h3>Мессенджеры</h3>
+            <p>WhatsApp · Telegram — по тому же номеру</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div>
+            <h3>География</h3>
+            <p>Бердск. Приём на дому у специалиста или выезд к вам.<br><span style="font-size:.9rem;color:var(--text-light);">Точный адрес — по телефону</span></p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">🕒</div>
+          <div>
+            <h3>Время работы</h3>
+            <p>По записи — уточняйте по телефону</p>
+          </div>
+        </div>
+        <a class="btn btn-accent" href="tel:+79137464577" style="margin-top:10px;">Позвонить и записаться</a>
+      </div>
+      <div class="map-box">
+        🗺️<br>Здесь будет карта<br><span style="font-size:.9rem;color:var(--text-light);">Бердск — добавим после уточнения адреса</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container footer-inner">
+    <div>
+      <strong>Лариса Морозова — детский массаж</strong><br>
+      Бердск, Новосибирская область<br>
+      <a href="tel:+79137464577">8 913 746-45-77</a>
+    </div>
+    <div>
+      ИП — уточняется<br>
+      Лицензия/сертификаты — уточняется<br>
+      <span style="font-size:.8rem;opacity:.7;">Политика конфиденциальности — добавим позже</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
